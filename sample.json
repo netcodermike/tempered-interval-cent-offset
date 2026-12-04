@@ -1,0 +1,23 @@
+{
+  "toleranceCents": 5,
+  "pairs": [
+    {
+      "label": "Just fifth",
+      "fromHz": 440,
+      "toHz": 660,
+      "expectedSemitones": 7
+    },
+    {
+      "label": "Down octave",
+      "fromHz": 880,
+      "toHz": 440,
+      "expectedSemitones": -12
+    },
+    {
+      "label": "Flattened reference",
+      "fromHz": 440,
+      "toHz": 437,
+      "expectedSemitones": 0
+    }
+  ]
+}
