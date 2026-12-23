@@ -20,3 +20,9 @@ The signed difference compares the measured interval with that target. Set toler
 
 After building, run `python check.py` with Python 3.11 or newer.
 The checks cover the sample, edge cases, and invalid inputs.
+
+## Report field `maximumDeviationCents`
+
+Largest absolute deviation in cents at display precision. Null for no intervals. Direction and tolerance use unrounded values. Each pair includes `rawDeviationCents` to explain differences that round to zero in the display.
+
+Every JSON object must have unique field names, including nested records.
